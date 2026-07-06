@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+
+# Logs
+*.log
+
+# Windows system files
+*.dat
+*.ini
+AppData/
+NTUSER.DAT*
